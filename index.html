@@ -1,162 +1,49 @@
 <!doctype html>
-<html lang="en">
-  <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Izerfan Technologies</title>
-    <meta name="description" content="Izerfan Technologies — Premium technology services and digital solutions." />
-    <meta property="og:title" content="Izerfan Technologies" />
-    <meta property="og:description" content="Premium technology partner for scalable digital growth." />
-    <meta property="og:type" content="website" />
-    <meta property="og:image" content="assets/logo.png" />
-    <meta name="twitter:card" content="summary_large_image" />
-    <meta name="theme-color" content="#0d5db8" />
-    <link rel="icon" type="image/png" href="assets/logo.png" />
-    <link rel="preconnect" href="https://fonts.googleapis.com" />
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
-    <link rel="stylesheet" href="styles.css" />
-  </head>
-  <body>
-    <header class="site-header">
-      <div class="container nav-wrap">
-        <a href="#home" class="brand">
-          <img src="assets/logo.png" alt="Izerfan Technologies logo" class="logo" />
-        </a>
-        <nav>
-          <ul class="nav-links">
-            <li><a href="#services" data-i18n="nav.services">Services</a></li>
-            <li><a href="#about" data-i18n="nav.about">About</a></li>
-            <li><a href="#why" data-i18n="nav.why">Why Us</a></li>
-            <li><a href="#contact" data-i18n="nav.contact">Contact</a></li>
-          </ul>
-        </nav>
-        <div class="header-actions">
-          <button id="theme-toggle" class="btn btn-secondary icon-btn" aria-label="Toggle theme">◐</button>
-          <button id="lang-toggle" class="btn btn-secondary" aria-label="Switch language">FR</button>
-        </div>
-      </div>
-    </header>
-
-    <main id="home">
-      <section class="hero section reveal">
-        <div class="hero-bg"></div>
-        <div class="container hero-grid">
-          <div>
-            <p class="kicker" data-i18n="hero.kicker">Premium Digital Partner</p>
-            <h1 data-i18n="hero.title">Modern Technology Solutions for Ambitious Businesses</h1>
-            <p class="lead" data-i18n="hero.text">We design, build, and optimize digital products with a premium standard and practical execution.</p>
-            <div class="actions">
-              <a href="#contact" class="btn" data-i18n="hero.cta1">Start Your Project</a>
-              <a href="#services" class="btn btn-secondary" data-i18n="hero.cta2">Explore Services</a>
-            </div>
-          </div>
-
-          <aside class="hero-panel reveal-delay">
-            <img src="assets/logo.png" alt="Izerfan Technologies logo" class="hero-logo" />
-            <h3 data-i18n="hero.cardTitle">Focused on outcomes</h3>
-            <ul>
-              <li data-i18n="hero.card1">Clear strategy</li>
-              <li data-i18n="hero.card2">Fast implementation</li>
-              <li data-i18n="hero.card3">Reliable delivery</li>
-            </ul>
-          </aside>
-        </div>
-      </section>
-
-      <section id="services" class="section reveal">
-        <div class="container">
-          <h2 data-i18n="services.title">Services</h2>
-          <div class="grid cards-3">
-            <a class="card service-card" href="service-web-development.html" aria-label="Web Development service details">
-              <h3 data-i18n="services.s1t">Web Development</h3>
-              <p data-i18n="services.s1d">High-performance websites and platforms optimized for conversion.</p>
-              <span class="service-link" data-i18n="services.learnmore">Learn more →</span>
-            </a>
-            <a class="card service-card" href="service-automation-ai.html" aria-label="Automation and AI service details">
-              <h3 data-i18n="services.s2t">Automation & AI</h3>
-              <p data-i18n="services.s2d">Smart workflows to reduce manual work and boost efficiency.</p>
-              <span class="service-link" data-i18n="services.learnmore">Learn more →</span>
-            </a>
-            <a class="card service-card" href="service-technical-consulting.html" aria-label="Technical Consulting service details">
-              <h3 data-i18n="services.s3t">Technical Consulting</h3>
-              <p data-i18n="services.s3d">Architecture, optimization, and strategic guidance for growth.</p>
-              <span class="service-link" data-i18n="services.learnmore">Learn more →</span>
-            </a>
-          </div>
-        </div>
-      </section>
-
-      <section id="about" class="section section-muted reveal">
-        <div class="container">
-          <h2 data-i18n="about.title">About Izerfan Technologies</h2>
-          <p class="max" data-i18n="about.text">We combine business understanding with engineering quality to ship digital products that are elegant, scalable, and maintainable.</p>
-          <div class="about-grid">
-            <article class="card">
-              <h3 data-i18n="about.m1t">Our Mission</h3>
-              <p data-i18n="about.m1d">Help companies turn ideas into reliable digital experiences with measurable impact.</p>
-            </article>
-            <article class="card">
-              <h3 data-i18n="about.m2t">How We Work</h3>
-              <p data-i18n="about.m2d">We keep things simple: clear scope, transparent communication, and high-quality execution.</p>
-            </article>
-            <article class="card">
-              <h3 data-i18n="about.m3t">What You Get</h3>
-              <p data-i18n="about.m3d">A modern website or product foundation that is fast, maintainable, and ready to scale.</p>
-            </article>
-          </div>
-        </div>
-      </section>
-
-      <section id="why" class="section reveal">
-        <div class="container">
-          <h2 data-i18n="why.title">Why Us</h2>
-          <div class="grid cards-3">
-            <article class="card"><h3 data-i18n="why.w1t">Premium Quality</h3><p data-i18n="why.w1d">Clean execution, modern UI, and strong technical standards.</p></article>
-            <article class="card"><h3 data-i18n="why.w2t">Simple Process</h3><p data-i18n="why.w2d">Clear communication, milestones, and transparent delivery.</p></article>
-            <article class="card"><h3 data-i18n="why.w3t">Long-term Value</h3><p data-i18n="why.w3d">Built to scale with your business and future needs.</p></article>
-          </div>
-        </div>
-      </section>
-
-      <section id="contact" class="section section-muted reveal">
-        <div class="container">
-          <div class="contact-pro card">
-            <div>
-              <h2 data-i18n="contact.title">Contact</h2>
-              <p data-i18n="contact.text">Tell us about your goals and we’ll propose the best next step.</p>
-              <p class="contact-meta">Email: <a href="mailto:contact@izerfan.com">contact@izerfan.com</a></p>
-            </div>
-            <a class="btn" href="mailto:contact@izerfan.com" data-i18n="contact.cta">Contact Us</a>
-          </div>
-        </div>
-      </section>
-    </main>
-
-    <footer class="site-footer">
-      <div class="container foot-pro">
-        <div class="foot-brand foot-block">
-          <img src="assets/logo.png" alt="Izerfan Technologies logo" class="foot-logo" />
-          <p data-i18n="footer.tag">Premium technology partner for scalable digital growth.</p>
-        </div>
-
-        <div class="foot-contact foot-block">
-          <p class="foot-contact-title" data-i18n="footer.contactTitle">Contact</p>
-          <p data-i18n="footer.address1">C1 - F1 - SF3520</p>
-          <p data-i18n="footer.address2">Ajman Free Zone</p>
-          <p data-i18n="footer.address3">United Arab Emirates</p>
-          <p><a href="tel:+971504028935" class="phone-ltr" dir="ltr">&#x200E;+971 50 402 8935&#x200E;</a></p>
-        </div>
-
-        <div class="foot-links foot-block">
-          <a href="#services" data-i18n="nav.services">Services</a>
-          <a href="#about" data-i18n="nav.about">About</a>
-          <a href="#contact" data-i18n="nav.contact">Contact</a>
-        </div>
-      </div>
-      <div class="container foot-bottom">© <span id="year"></span> Izerfan Technologies</div>
-    </footer>
-
-    <script src="script.js"></script>
-  </body>
-</html>
+<html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Studio digital, data &amp; IA — Izerfan</title><meta name="description" content="Izerfan, studio de stratégie digitale, data et IA pour le commerce, la distribution et l’industrie.">
+<meta name="theme-color" content="#f8f7f3"><meta property="og:title" content="Studio digital, data &amp; IA — Izerfan"><meta property="og:description" content="Izerfan, studio de stratégie digitale, data et IA pour le commerce, la distribution et l’industrie.">
+<link rel="alternate" hreflang="fr" href="index.html"><link rel="alternate" hreflang="en" href="en/index.html"><link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="preload" href="assets/fonts/dm-sans.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="assets/site.css"><script defer src="assets/site.js"></script></head>
+<body><a class="skip" href="#main">Aller au contenu</a>
+        <header class="site-header"><div class="head-inner">
+        <a href="index.html" class="logo" aria-label="Izerfan — Accueil"><span class="wordmark"><svg class="brand-mark" width="39" height="35" viewBox="0 0 40 36" fill="currentColor" aria-hidden="true"><path d="M20 0h7L7.4 34h-7zM32.5 0h7L20 34h-7zM32.8 21.5l6.4 12.5h-14z"/></svg><span>izerfan<span class="brand-period">.</span></span></span></a>
+        <nav class="desktop-nav" aria-label="Navigation principale"><a href="expertises.html">Expertises</a><a href="secteurs.html">Secteurs</a><a href="cas-usage.html">Cas d’usage</a><a href="studio.html">Le studio</a><a href="journal.html">Journal</a></nav>
+        <div class="head-tools"><nav class="langs" aria-label="Langue"><a lang="fr" hreflang="fr" aria-label="Français" href="index.html" aria-current="true">FR</a><a lang="en" hreflang="en" aria-label="English" href="en/index.html">EN</a></nav><a class="button button-dark head-cta" href="contact.html">Parlons projet <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.55" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 19 19 5M6 5h13v13"/></svg></a>
+        <details class="mobile-menu"><summary aria-label="Menu"><span class="open-icon"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.55" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 8h18M3 16h18"/></svg></span><span class="close-icon"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.55" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 5 14 14M19 5 5 19"/></svg></span></summary>
+        <nav aria-label="Navigation mobile"><a href="expertises.html">Expertises</a><a href="secteurs.html">Secteurs</a><a href="cas-usage.html">Cas d’usage</a><a href="studio.html">Le studio</a><a href="journal.html">Journal</a><a class="button button-dark head-cta" href="contact.html">Parlons projet <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.55" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 19 19 5M6 5h13v13"/></svg></a></nav></details></div></div></header><main id="main"><section class="hero" aria-label="À la une"><div class="slide slide-0" data-slide>
+            <div class="hero-art"><img fetchpriority="high" src="assets/images/sculpture.webp" width="1344" height="896" alt=""></div>
+            <div class="hero-content"><h1 class="hero-title">L’intelligence<em>à l’œuvre.</em></h1>
+            <p>Izerfan conçoit des produits numériques, des plateformes de données et des agents IA pour les équipes de terrain.</p><a class="button button-lilac" href="expertises.html">Explorer nos expertises<svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.55" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 19 19 5M6 5h13v13"/></svg></a></div></div><div class="slide slide-1" data-slide hidden>
+            <div class="hero-art"><img loading="lazy" src="assets/images/commerce.webp" width="1344" height="896" alt=""></div>
+            <div class="hero-content"><h2 class="hero-title">Le commerce<em>en continu.</em></h2>
+            <p>Relier le stock des boutiques aux commandes en ligne pour que chaque promesse de retrait puisse être tenue.</p><a class="button button-lilac" href="cas-usage/stock-omnicanal.html">Explorer le cas d’usage<svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.55" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 19 19 5M6 5h13v13"/></svg></a></div></div><div class="slide slide-2" data-slide hidden>
+            <div class="hero-art"><img loading="lazy" src="assets/images/industrie.webp" width="1344" height="896" alt=""></div>
+            <div class="hero-content"><h2 class="hero-title">L’industrie<em>en pratique.</em></h2>
+            <p>Mettre la bonne procédure entre les mains des équipes, au bon poste et dans la bonne version.</p><a class="button button-lilac" href="cas-usage/assistance-atelier.html">Explorer le cas d’usage<svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.55" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 19 19 5M6 5h13v13"/></svg></a></div></div>
+        <div class="hero-base"><a href="#expertise"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.55" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v15m-6-6 6 6 6-6"/></svg> <span>Vers nos expertises</span></a>
+        <div class="carousel-ctrl" hidden><button type="button" data-dir="-1" aria-label="Sujet précédent"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.55" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20.5 12h-16m6-6-6 6 6 6"/></svg></button>
+        <span aria-live="polite" aria-atomic="true"><strong data-count>01</strong><i>/</i>03</span>
+        <button type="button" data-dir="1" aria-label="Sujet suivant"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.55" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3.5 12h16m-6-6 6 6-6 6"/></svg></button></div></div></section>
+        <div class="sector-strip wrap"><span>Secteurs d’intervention</span><div><a href="secteurs/commerce.html"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.55" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 10h16l-2-6H6l-2 6ZM5.5 10v10H19V10M9 20v-6h4v6M8 4l-.8 6M12 4v6m4-6 .8 6"/></svg>Commerce<svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.55" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 19 19 5M6 5h13v13"/></svg></a><a href="secteurs/distribution.html"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.55" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m3 7 9-4 9 4-9 5Zm0 0v10l9 5 9-5V7M12 12v10M7.5 5l9 4.5"/></svg>Distribution<svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.55" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 19 19 5M6 5h13v13"/></svg></a><a href="secteurs/industrie.html"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.55" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2.5 20h19V9l-6 3V8l-6 4-1-9H5L4 14H2.5ZM7 16h1m4 0h1m4 0h1"/></svg>Industrie<svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.55" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 19 19 5M6 5h13v13"/></svg></a></div></div>
+        <section class="home-services wrap" id="expertise"><div class="section-aside"><h2>Nos <em>expertises.</em></h2>
+        <p>Du premier arbitrage à la mise en service, six expertises pour transformer une difficulté métier en outil de travail.</p><a class="line-link" href="expertises.html">Toutes les expertises<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.55" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 19 19 5M6 5h13v13"/></svg></a></div>
+        <div class="service-list"><details class="service-row" open><summary><span class="service-icon"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.55" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="m15.8 8.2-2.2 5.4-5.4 2.2 2.2-5.4Z"/></svg></span><h3>Stratégie numérique</h3><span class="expand"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.55" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h16M12 4v16"/></svg></span></summary>
+            <div class="service-body"><p>Décider où investir en partant des gestes qui coûtent du temps à vos équipes et des attentes de vos clients.</p><a class="text-link" href="expertises/strategie-numerique.html">Découvrir l’expertise <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.55" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 19 19 5M6 5h13v13"/></svg></a></div></details><details class="service-row"><summary><span class="service-icon"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.55" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m12 2 2.4 6.1L21 11l-6.6 2.9L12 21l-2.3-7.1L3 11l6.7-2.9Zm7 15 1 2.4 2 1-2 1L19 24l-1-2.6-2-1 2-1Z"/></svg></span><h3>IA générative et agents</h3><span class="expand"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.55" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h16M12 4v16"/></svg></span></summary>
+            <div class="service-body"><p>Donner aux équipes un assistant capable de retrouver une information, de préparer une réponse ou de proposer une action vérifiable.</p><a class="text-link" href="expertises/agents-ia.html">Découvrir l’expertise <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.55" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 19 19 5M6 5h13v13"/></svg></a></div></details><details class="service-row"><summary><span class="service-icon"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.55" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3.5" y="3.5" width="17" height="17" rx="2"/><path d="M4 8h16m-10 0v12"/></svg></span><h3>Design et développement produit</h3><span class="expand"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.55" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h16M12 4v16"/></svg></span></summary>
+            <div class="service-body"><p>Concevoir des applications que les utilisateurs peuvent prendre en main et que les équipes techniques peuvent faire évoluer.</p><a class="text-link" href="expertises/produits-numeriques.html">Découvrir l’expertise <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.55" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 19 19 5M6 5h13v13"/></svg></a></div></details><details class="service-row"><summary><span class="service-icon"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.55" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><ellipse cx="12" cy="6" rx="8" ry="3"/><path d="M4 6v12c0 1.7 3.6 3 8 3s8-1.3 8-3V6M4 12c0 1.6 3.6 3 8 3s8-1.4 8-3"/></svg></span><h3>Plateformes de données</h3><span class="expand"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.55" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h16M12 4v16"/></svg></span></summary>
+            <div class="service-body"><p>Réconcilier les données de vente, de stock et d’exploitation pour que les équipes travaillent avec les mêmes définitions.</p><a class="text-link" href="expertises/plateformes-data.html">Découvrir l’expertise <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.55" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 19 19 5M6 5h13v13"/></svg></a></div></details><details class="service-row"><summary><span class="service-icon"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.55" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 10h16l-2-6H6l-2 6ZM5.5 10v10H19V10M9 20v-6h4v6M8 4l-.8 6M12 4v6m4-6 .8 6"/></svg></span><h3>Commerce omnicanal</h3><span class="expand"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.55" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h16M12 4v16"/></svg></span></summary>
+            <div class="service-body"><p>Faire circuler catalogues, commandes et réservations entre e-commerce, points de vente et service client.</p><a class="text-link" href="expertises/commerce-omnicanal.html">Découvrir l’expertise <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.55" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 19 19 5M6 5h13v13"/></svg></a></div></details><details class="service-row"><summary><span class="service-icon"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.55" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m3 8 9-5 9 5-9 5Zm0 4 9 5 9-5M3 16l9 5 9-5"/></svg></span><h3>Modernisation des systèmes</h3><span class="expand"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.55" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h16M12 4v16"/></svg></span></summary>
+            <div class="service-body"><p>Faire évoluer les applications métier en protégeant les opérations qui en dépendent au quotidien.</p><a class="text-link" href="expertises/modernisation.html">Découvrir l’expertise <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.55" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 19 19 5M6 5h13v13"/></svg></a></div></details></div></section>
+        <section class="home-cases"><div class="wrap"><div class="section-heading"><div><h2>Sur le <em>terrain.</em></h2>
+        <p>Trois cas d’usage illustratifs, du comptoir à l’atelier.</p></div>
+        <a class="line-link" href="cas-usage.html">Tous les cas d’usage<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.55" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 19 19 5M6 5h13v13"/></svg></a></div>
+        <div class="image-grid"><a class="image-card" href="cas-usage/stock-omnicanal.html"><div class="card-photo"><img loading="lazy" src="assets/images/commerce.webp" width="1150" height="766" alt=""><span class="image-arrow"><svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.55" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 19 19 5M6 5h13v13"/></svg></span></div>
+            <span class="category">Commerce omnicanal</span><h3>Un stock partagé entre le site et les boutiques</h3></a><a class="image-card" href="cas-usage/assistance-atelier.html"><div class="card-photo"><img loading="lazy" src="assets/images/industrie.webp" width="1150" height="766" alt=""><span class="image-arrow"><svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.55" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 19 19 5M6 5h13v13"/></svg></span></div>
+            <span class="category">Industrie et IA</span><h3>Un assistant documentaire pour l’atelier</h3></a><a class="image-card" href="cas-usage/commandes-distributeur.html"><div class="card-photo"><img loading="lazy" src="assets/images/distribution.webp" width="1150" height="766" alt=""><span class="image-arrow"><svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.55" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 19 19 5M6 5h13v13"/></svg></span></div>
+            <span class="category">Distribution B2B</span><h3>Des commandes B2B saisies une seule fois</h3></a></div></div></section>
+        <section class="home-journal wrap"><div class="section-heading"><h2>Le <em>journal.</em></h2><a class="line-link" href="journal.html">Tout le journal<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.55" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 19 19 5M6 5h13v13"/></svg></a></div><div class="journal-rows"><a href="journal/choisir-premier-agent.html"><span class="category">Guide pratique</span><h3>Comment choisir un premier projet d’agent IA</h3><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.55" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 19 19 5M6 5h13v13"/></svg></a><a href="journal/promettre-un-stock-fiable.html"><span class="category">Commerce</span><h3>Quel stock peut-on promettre en ligne ?</h3><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.55" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 19 19 5M6 5h13v13"/></svg></a><a href="journal/moderniser-par-etapes.html"><span class="category">Ingénierie</span><h3>Remplacer une application métier par étapes</h3><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.55" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 19 19 5M6 5h13v13"/></svg></a></div></section><section class="contact-band"><div class="wrap"><h2>Parlons de <em>votre projet.</em></h2>
+        <a class="cta-round" href="contact.html" aria-label="Contacter Izerfan"><svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.55" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 19 19 5M6 5h13v13"/></svg></a></div></section></main><footer class="footer"><div class="wrap"><div class="footer-main"><a class="logo" href="index.html" aria-label="Izerfan — Accueil"><span class="wordmark"><svg class="brand-mark" width="39" height="35" viewBox="0 0 40 36" fill="currentColor" aria-hidden="true"><path d="M20 0h7L7.4 34h-7zM32.5 0h7L20 34h-7zM32.8 21.5l6.4 12.5h-14z"/></svg><span>izerfan<span class="brand-period">.</span></span></span></a>
+        <p>Studio de stratégie digitale, de design et d’ingénierie.</p>
+        <a class="footer-email" href="mailto:contact@izerfan.com">contact@izerfan.com <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.55" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 19 19 5M6 5h13v13"/></svg></a></div>
+        <div class="footer-bottom"><span>© Izerfan</span><nav aria-label="Pied de page"><a href="expertises.html">Expertises</a><a href="secteurs.html">Secteurs</a><a href="cas-usage.html">Cas d’usage</a><a href="studio.html">Le studio</a><a href="journal.html">Journal</a><a href="contact.html">Contact</a></nav></div></div></footer></body></html>

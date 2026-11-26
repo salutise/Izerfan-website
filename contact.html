@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Contact — Izerfan</title><meta name="description" content="Présentez votre projet à Izerfan et préparez un premier échange avec le studio.">
+<meta name="theme-color" content="#f8f7f3"><meta property="og:title" content="Contact — Izerfan"><meta property="og:description" content="Présentez votre projet à Izerfan et préparez un premier échange avec le studio.">
+<link rel="alternate" hreflang="fr" href="contact.html"><link rel="alternate" hreflang="en" href="en/contact.html"><link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="preload" href="assets/fonts/dm-sans.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="assets/site.css"><link rel="stylesheet" href="assets/contact.css"><script defer src="assets/contact.js"></script><script defer src="assets/site.js"></script></head>
+<body><a class="skip" href="#main">Aller au contenu</a>
+        <header class="site-header"><div class="head-inner">
+        <a href="index.html" class="logo" aria-label="Izerfan — Accueil"><span class="wordmark"><svg class="brand-mark" width="39" height="35" viewBox="0 0 40 36" fill="currentColor" aria-hidden="true"><path d="M20 0h7L7.4 34h-7zM32.5 0h7L20 34h-7zM32.8 21.5l6.4 12.5h-14z"/></svg><span>izerfan<span class="brand-period">.</span></span></span></a>
+        <nav class="desktop-nav" aria-label="Navigation principale"><a href="expertises.html">Expertises</a><a href="secteurs.html">Secteurs</a><a href="cas-usage.html">Cas d’usage</a><a href="studio.html">Le studio</a><a href="journal.html">Journal</a></nav>
+        <div class="head-tools"><nav class="langs" aria-label="Langue"><a lang="fr" hreflang="fr" aria-label="Français" href="contact.html" aria-current="true">FR</a><a lang="en" hreflang="en" aria-label="English" href="en/contact.html">EN</a></nav><a class="button button-dark head-cta" href="contact.html">Parlons projet <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.55" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 19 19 5M6 5h13v13"/></svg></a>
+        <details class="mobile-menu"><summary aria-label="Menu"><span class="open-icon"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.55" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 8h18M3 16h18"/></svg></span><span class="close-icon"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.55" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 5 14 14M19 5 5 19"/></svg></span></summary>
+        <nav aria-label="Navigation mobile"><a href="expertises.html">Expertises</a><a href="secteurs.html">Secteurs</a><a href="cas-usage.html">Cas d’usage</a><a href="studio.html">Le studio</a><a href="journal.html">Journal</a><a class="button button-dark head-cta" href="contact.html">Parlons projet <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.55" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 19 19 5M6 5h13v13"/></svg></a></nav></details></div></div></header><main id="main">
+    <section class="contact-page" aria-labelledby="contact-title">
+      <div class="wrap contact-layout">
+        <div class="contact-intro">
+          <p class="contact-kicker">Contact</p>
+          <h1 class="page-title contact-title" id="contact-title">Parlons de <em>votre projet.</em></h1>
+          <p class="contact-lead">Un outil à repenser, un projet qui démarre, une question à creuser ? Dites-nous ce que vous avez en tête.</p>
+          <div class="contact-direct">
+            <p>Écrivez-nous directement</p>
+            <a href="mailto:contact@izerfan.com">contact@izerfan.com <span aria-hidden="true">↗</span></a>
+          </div>
+        </div>
+        <form class="contact-form" data-project-contact data-subject="Demande de projet"
+              action="mailto:contact@izerfan.com" method="post" enctype="text/plain">
+          <div class="contact-fields-row">
+            <div class="contact-field">
+              <label for="contact-name">Votre nom</label>
+              <input id="contact-name" type="text" name="name" autocomplete="name" required>
+            </div>
+            <div class="contact-field">
+              <label for="contact-email">Votre e-mail</label>
+              <input id="contact-email" type="email" name="email" autocomplete="email" required>
+            </div>
+          </div>
+          <div class="contact-field">
+            <label for="contact-company">Entreprise <span>(facultatif)</span></label>
+            <input id="contact-company" type="text" name="company" autocomplete="organization">
+          </div>
+          <div class="contact-field">
+            <label for="contact-project">Votre projet</label>
+            <textarea id="contact-project" name="project" rows="5" aria-describedby="contact-project-hint" required></textarea>
+            <span class="contact-hint" id="contact-project-hint">Quel problème souhaitez-vous résoudre, et pour qui ?</span>
+          </div>
+          <p class="contact-draft-note" id="contact-draft-note">Ce formulaire ouvre un brouillon dans votre messagerie. Vous pourrez le relire avant de l’envoyer.</p>
+          <button class="contact-submit" type="submit" aria-describedby="contact-draft-note">
+            Préparer mon e-mail <span aria-hidden="true">↗</span>
+          </button>
+          <div role="status" aria-live="polite">
+            <div class="contact-feedback" hidden>
+              <p>Votre brouillon est prêt. Si votre messagerie ne s’est pas ouverte, utilisez le lien ci-dessous.</p>
+              <a class="contact-draft-link" href="mailto:contact@izerfan.com">Ouvrir le brouillon <span aria-hidden="true">↗</span></a>
+            </div>
+          </div>
+        </form>
+      </div>
+    </section>
+    </main><footer class="footer"><div class="wrap"><div class="footer-main"><a class="logo" href="index.html" aria-label="Izerfan — Accueil"><span class="wordmark"><svg class="brand-mark" width="39" height="35" viewBox="0 0 40 36" fill="currentColor" aria-hidden="true"><path d="M20 0h7L7.4 34h-7zM32.5 0h7L20 34h-7zM32.8 21.5l6.4 12.5h-14z"/></svg><span>izerfan<span class="brand-period">.</span></span></span></a>
+        <p>Studio de stratégie digitale, de design et d’ingénierie.</p>
+        <a class="footer-email" href="mailto:contact@izerfan.com">contact@izerfan.com <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.55" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 19 19 5M6 5h13v13"/></svg></a></div>
+        <div class="footer-bottom"><span>© Izerfan</span><nav aria-label="Pied de page"><a href="expertises.html">Expertises</a><a href="secteurs.html">Secteurs</a><a href="cas-usage.html">Cas d’usage</a><a href="studio.html">Le studio</a><a href="journal.html">Journal</a><a href="contact.html">Contact</a></nav></div></div></footer></body></html>

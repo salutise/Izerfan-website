@@ -1,0 +1,137 @@
+.studio-opening {
+  padding-block: clamp(3.5rem, 8vw, 8.75rem) clamp(3.75rem, 8vw, 8rem);
+}
+
+.studio-opening .page-title {
+  max-width: 16em;
+  margin: 0;
+  text-wrap: balance;
+}
+
+.studio-spread {
+  margin-top: clamp(2.5rem, 5vw, 5.5rem);
+  display: grid;
+  grid-template-columns: minmax(0, 1.16fr) minmax(0, .84fr);
+  gap: clamp(2rem, 7vw, 8rem);
+  align-items: center;
+}
+
+.studio-spread img {
+  width: 100%;
+  height: auto;
+  aspect-ratio: 13 / 9;
+  object-fit: cover;
+  display: block;
+}
+
+.studio-introduction p,
+.studio-method p,
+.studio-step dd {
+  margin: 0;
+  line-height: 1.55;
+}
+
+.studio-introduction .studio-lead {
+  font-size: clamp(1.26rem, 2.03vw, 2rem);
+  line-height: 1.29;
+  margin-bottom: 1.2em;
+  letter-spacing: -.028em;
+}
+
+.studio-method {
+  border-top: 1px solid #a4a5a1;
+  padding-block: clamp(3rem, 6vw, 6rem) clamp(4.5rem, 8vw, 8rem);
+}
+
+.studio-method-intro {
+  display: grid;
+  grid-template-columns: minmax(0, 1.16fr) minmax(0, .84fr);
+  gap: clamp(2rem, 7vw, 8rem);
+  align-items: end;
+}
+
+.studio-method-intro h2 {
+  font-size: clamp(2.25rem, 4.2vw, 4rem);
+  line-height: 1.03;
+  letter-spacing: -.04em;
+  font-weight: 500;
+  margin: 0;
+  text-wrap: balance;
+}
+
+.studio-method-intro p {
+  max-width: 43ch;
+}
+
+.studio-steps {
+  padding: 0;
+  margin: clamp(2.5rem, 5vw, 5rem) 0 2.5rem;
+  list-style: none;
+  counter-reset: studio-method-step;
+}
+
+.studio-step {
+  position: relative;
+  display: grid;
+  grid-template-columns: minmax(0, .8fr) minmax(0, 1.2fr);
+  gap: clamp(1.75rem, 4vw, 4rem);
+  border-top: 1px solid #b8b9b5;
+  padding: clamp(1.5rem, 3.3vw, 3.25rem) 0 clamp(1.75rem, 3.3vw, 3.25rem) clamp(3.4rem, 7vw, 6.5rem);
+  counter-increment: studio-method-step;
+}
+
+.studio-step:last-child {
+  border-bottom: 1px solid #b8b9b5;
+}
+
+.studio-step::before {
+  content: counter(studio-method-step, decimal-leading-zero);
+  position: absolute;
+  left: 0;
+  top: clamp(1.5rem, 3.3vw, 3.25rem);
+  font-variant-numeric: tabular-nums;
+  font-size: 1rem;
+  line-height: 1.7;
+}
+
+.studio-step h3 {
+  font-size: clamp(1.35rem, 2.6vw, 2.25rem);
+  font-weight: 500;
+  letter-spacing: -.035em;
+  line-height: 1.12;
+  margin: 0;
+  text-wrap: balance;
+}
+
+.studio-step dl {
+  margin: 1.05rem 0 0;
+}
+
+.studio-step dt {
+  font-weight: 650;
+  font-size: .85rem;
+  margin-bottom: .15rem;
+}
+
+.studio-cta {
+  display: inline-flex;
+  align-items: center;
+  gap: .8em;
+}
+
+@media (max-width: 760px) {
+  .studio-spread,
+  .studio-method-intro {
+    grid-template-columns: 1fr;
+    gap: 1.75rem;
+  }
+
+  .studio-spread img {
+    aspect-ratio: 16 / 9;
+  }
+
+  .studio-step {
+    grid-template-columns: 1fr;
+    gap: .75rem;
+  }
+}
